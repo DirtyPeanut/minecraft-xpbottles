@@ -1,0 +1,6 @@
+name: DirtyPeanutXPBottles
+main: dirtypeanut.xp.Bottles
+version: '0.9.2'
+api-version: '26.3'
+author: Dirty Peanut
+description: Dirty Peanut XP Bottles. Craft reusable XP bottles. Drink to recover, sneak and throw to share.

@@ -1,0 +1,4 @@
+# Preserve the exact bytes of resources packaged in the release JAR.
+/LICENSE -text
+/plugin.yml -text
+/config.yml -text

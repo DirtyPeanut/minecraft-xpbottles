@@ -1,0 +1,41 @@
+# Additional XP charged per bottle. 0 disables the tax. Decimals are allowed.
+# Round half up per bottle, including bulk fills. Restart Paper after changes.
+fill-tax-percent: 10
+
+# Level from zero. The plugin converts this to XP before adding the tax.
+# Recipes are shapeless and complete. Repeat an item to require more than one.
+# Use 1 to 9 item slots per recipe. Restart Paper after editing.
+# Each key is a permanent tier ID. Add or remove entries and restart.
+# Use a Minecraft text color or quoted "#RRGGBB". liquid-color defaults to color.
+# To turn off all crafting and filling, use bottles: {}
+bottles:
+  small:
+    name: "Small Bottle o' Enchanting"
+    color: white
+    liquid-color: "#FFFFFF"
+    level: 5
+    recipe: [GLASS_BOTTLE, LAPIS_LAZULI]
+  medium:
+    name: "Medium Bottle o' Enchanting"
+    color: green
+    liquid-color: "#66EE44"
+    level: 10
+    recipe: [GLASS_BOTTLE, LAPIS_LAZULI, COPPER_INGOT]
+  large:
+    name: "Large Bottle o' Enchanting"
+    color: blue
+    liquid-color: "#4488FF"
+    level: 15
+    recipe: [GLASS_BOTTLE, LAPIS_LAZULI, IRON_INGOT]
+  grand:
+    name: "Grand Bottle o' Enchanting"
+    color: light_purple
+    liquid-color: "#B044FF"
+    level: 20
+    recipe: [GLASS_BOTTLE, LAPIS_LAZULI, GOLD_INGOT]
+  jumbo:
+    name: "Jumbo Bottle o' Enchanting"
+    color: gold
+    liquid-color: "#FFB515"
+    level: 30
+    recipe: [GLASS_BOTTLE, LAPIS_LAZULI, ENDER_PEARL]
