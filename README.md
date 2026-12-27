@@ -1,3 +1,5 @@
+<img align="right" src="docs/icon.png" width="120" height="120" alt="Peanut-shaped bottle filled with glowing green XP">
+
 # Dirty Peanut XP Bottles
 
 Save XP for your next enchantment or share it with a friend. Craft a bottle, fill it at an enchanting table, then **drink it to reuse the bottle** or **throw it to release XP orbs**.
