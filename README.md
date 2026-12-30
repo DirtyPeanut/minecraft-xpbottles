@@ -53,7 +53,7 @@ These examples use vanilla Minecraft textures in a test world. The chest is arra
 2. Download [`DirtyPeanutXPBottles-0.9.2.jar`](https://github.com/DirtyPeanut/minecraft-xpbottles/releases/download/v0.9.2/DirtyPeanutXPBottles-0.9.2.jar) and put it in the `plugins` folder. You can [build the JAR from source](#build-and-test).
 3. Start the server. With the default settings, the console reports `Ready with 5 recipes, XP fill tax 10%`.
 
-Tested with Paper 26.3 build 278 and Java 25.
+Tested with Paper 26.3 build 278 and Java 25. On Paper 26.4.1 beta build 91, startup and simulated bottle interactions passed. Multiplayer on 26.4.1 and Folia remain untested.
 
 ## Configure your server
 
