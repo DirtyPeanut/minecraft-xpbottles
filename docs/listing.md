@@ -18,9 +18,9 @@ Requires Paper and Java 25. Players can join with vanilla Minecraft. No resource
 
 ### Documentation
 
-[Installation](https://github.com/DirtyPeanut/minecraft-xpbottles#install) · [Crafting recipes](https://github.com/DirtyPeanut/minecraft-xpbottles#craft-a-bottle) · [Filling and using bottles](https://github.com/DirtyPeanut/minecraft-xpbottles#fill-and-use-bottles)
+[Installation](https://github.com/DirtyPeanut/minecraft-xpbottles#install) · [Crafting recipes](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/docs/player-guide.md#craft-a-bottle) · [Filling and using bottles](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/docs/player-guide.md#fill-and-use-bottles)
 
-[Server settings](https://github.com/DirtyPeanut/minecraft-xpbottles#configure-your-server) · [Custom bottles](https://github.com/DirtyPeanut/minecraft-xpbottles#custom-bottles) · [Troubleshooting](https://github.com/DirtyPeanut/minecraft-xpbottles#troubleshooting)
+[Server settings](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/docs/configuration.md#configure-your-server) · [Custom bottles](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/docs/configuration.md#custom-bottles) · [Troubleshooting](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/docs/configuration.md#troubleshooting)
 
 [Source code](https://github.com/DirtyPeanut/minecraft-xpbottles) · [Changelog](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/CHANGELOG.md) · [Report an issue](https://github.com/DirtyPeanut/minecraft-xpbottles/issues) · [MIT license](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/LICENSE)
 
