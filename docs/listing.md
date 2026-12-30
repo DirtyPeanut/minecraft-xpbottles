@@ -18,11 +18,15 @@ Requires Paper and Java 25. Players can join with vanilla Minecraft. No resource
 
 ### Documentation
 
-[Installation](https://github.com/DirtyPeanut/minecraft-xpbottles#install) · [Crafting recipes](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/docs/player-guide.md#craft-a-bottle) · [Filling and using bottles](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/docs/player-guide.md#fill-and-use-bottles)
+- [Player guide](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/docs/player-guide.md)
+- [Installation](https://github.com/DirtyPeanut/minecraft-xpbottles#install)
+- [Server configuration](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/docs/configuration.md)
 
-[Server settings](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/docs/configuration.md#configure-your-server) · [Custom bottles](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/docs/configuration.md#custom-bottles) · [Troubleshooting](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/docs/configuration.md#troubleshooting)
+### Project links
 
-[Source code](https://github.com/DirtyPeanut/minecraft-xpbottles) · [Changelog](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/CHANGELOG.md) · [Report an issue](https://github.com/DirtyPeanut/minecraft-xpbottles/issues) · [MIT license](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/LICENSE)
+- [Source code](https://github.com/DirtyPeanut/minecraft-xpbottles)
+- [Changelog](https://github.com/DirtyPeanut/minecraft-xpbottles/blob/main/CHANGELOG.md)
+- [Report an issue](https://github.com/DirtyPeanut/minecraft-xpbottles/issues)
 
 ### Screenshots
 
