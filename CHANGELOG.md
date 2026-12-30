@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.9.2 · Public beta
+## 0.9.2
 
 - Craft five sizes of reusable XP bottles. Choose between drinking a bottle and throwing it to share XP.
 - Customize tier names, colors, capacities, recipes and the fill tax.
